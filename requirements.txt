@@ -1,0 +1,10 @@
+# Python 3.7. These notebooks were written in 2019 and need libraries from that time.
+# shap 0.29.3 is the version SHAP.ipynb installed. The other pins are inferred from the
+# APIs the notebooks use, not from a lock file.
+numpy==1.17.5
+pandas==0.25.3          # display.max_colwidth=-1 is rejected by newer pandas
+scikit-learn==0.21.3    # LIME.ipynb uses OneHotEncoder(categorical_features=...), removed in 0.22
+matplotlib==3.1.1
+lime==0.1.1.36
+shap==0.29.3
+jupyter
